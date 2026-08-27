@@ -1,6 +1,6 @@
 # TOD-Agent-Resilience
 
-Official implementation of:
+Implementation of:
 
 Benchmarking the Resilience of Task-Oriented Dialogue Agents Under disturbance
 
