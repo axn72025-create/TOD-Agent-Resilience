@@ -1,0 +1,22 @@
+pymongo
+tk
+urllib3<2.0
+datasets
+flask
+sentence_transformers
+openai
+together
+tenacity
+matplotlib
+python-dotenv
+mistralai
+anthropic
+fuzzywuzzy
+python-Levenshtein
+krippendorff
+pingouin
+pandas
+statsmodels
+seaborn
+markdown
+# irrcac install this manually with args --no-deps
