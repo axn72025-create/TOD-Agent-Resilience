@@ -9,8 +9,6 @@ Benchmarking the Resilience of Task-Oriented Dialogue Agents Under disturbance
 ## 1. Environment
 
 The experiments require Python 3.12.  
-We recommend creating separate virtual environments for the two underlying projects according to their respective installation instructions.
-
 
 ## 2. Run tau2-bench
 
